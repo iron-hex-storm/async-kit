@@ -1,0 +1,6 @@
+# local ignores - iron-hex-storm
+*.db
+*.sqlite
+.env.local
+.direnv/
+.vscode/
